@@ -1,0 +1,70 @@
+#include<stdio.h>
+void main(){
+    char a_c;
+    int sales;
+    float com;
+printf("enter your area code\n");
+printf("your choice are 'x','y,',z,\n");
+scanf("%c",&a_c);
+printf("Please enter total sales\n");
+scanf("%d",&sales);
+switch (a_c)
+{
+case 'x':
+    if(sales<1000){
+        com=sales*0.10;
+        printf("your commission is %f\n",com);
+    }
+    else if (sales<5000)
+    {
+        com=sales*0.12;
+        printf("your commission is %f\n",com); 
+    }
+    else if (sales>=5000)
+    {
+       com=sales*0.15;
+        printf("your commission is %f\n",com); 
+    }
+    break;
+
+
+case 'y':
+if(sales<1500){
+        com=sales*0.10;
+        printf("your commission is %f\n",com);
+    }
+    else if (sales<7000)
+    {
+        com=sales*0.12;
+        printf("your commission is %f\n",com); 
+    }
+    else if (sales>=7000)
+    {
+       com=sales*0.15;
+        printf("your commission is %f\n",com); 
+    }
+    break;
+
+case 'z':
+if(sales<1200){
+        com=sales*0.10;
+        printf("your commission is %f\n",com);
+    }
+    else if (sales<6500)
+    {
+        com=sales*0.12;
+        printf("your commission is %f\n",com); 
+    }
+    else if (sales>=6500)
+    {
+       com=sales*0.15;
+        printf("your commission is %f\n",com); 
+    }
+    break;
+
+
+default:
+printf("please enter valid choice\n");
+    break;
+}
+}
